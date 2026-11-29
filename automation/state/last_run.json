@@ -1,7 +1,35 @@
 {
-  "finished_at": "2026-11-29T15:46:12.391569+00:00",
+  "finished_at": "2026-11-29T22:13:27.972287+00:00",
   "published": false,
   "count": 0,
-  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
-  "published_last_week": 3
+  "reason": "all 5 topic(s) failed review",
+  "failed_attempts": [
+    {
+      "topic": "Prompt Engineering: How to Get Useful Work Out of AI Agents and LLMs",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHqjvsNAo3riheysDe'}"
+    },
+    {
+      "topic": "An Agent That Runs All Weekend Can Also Fail All Weekend: Architecting 24/7 AI Agents",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHrFBzfWi9ig87YL3a'}"
+    },
+    {
+      "topic": "Most of us prep the idea and skip prepping the agents",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHrmSQurQ5MvQkCzeH'}"
+    },
+    {
+      "topic": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHsFDcgiLphGqnL2zz'}"
+    },
+    {
+      "topic": "You Don't Need an LLM to Make Every Decision in Your Application",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHsjivMXLrnfz4Yr13'}"
+    }
+  ],
+  "usage": {
+    "calls": 5,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0
+  }
 }

@@ -605,5 +605,50 @@
     ],
     "reason": "banned patterns survived the rewrite: dated-language",
     "failed_at": "2026-11-24T18:08:21.619048+00:00"
+  },
+  {
+    "key": "agents engineering get llms out prompt useful work",
+    "title": "Prompt Engineering: How to Get Useful Work Out of AI Agents and LLMs",
+    "source_urls": [
+      "https://dev.to/kami_butt_69b922ade8de012/prompt-engineering-how-to-get-useful-work-out-of-ai-agents-and-llms-3dak"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHqjvsNAo3riheysDe'}",
+    "failed_at": "2026-11-29T22:13:27.495744+00:00"
+  },
+  {
+    "key": "agent agents all also architecting fail runs weekend",
+    "title": "An Agent That Runs All Weekend Can Also Fail All Weekend: Architecting 24/7 AI Agents",
+    "source_urls": [
+      "https://dev.to/shakti_mishra_308e9f36b5d/an-agent-that-runs-all-weekend-can-also-fail-all-weekend-architecting-247-ai-agents-c6f"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHrFBzfWi9ig87YL3a'}",
+    "failed_at": "2026-11-29T22:13:27.609962+00:00"
+  },
+  {
+    "key": "agents idea prep prepping skip",
+    "title": "Most of us prep the idea and skip prepping the agents",
+    "source_urls": [
+      "https://dev.to/mo_jeepn/most-of-us-prep-the-idea-and-skip-prepping-the-agents-3788"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHrmSQurQ5MvQkCzeH'}",
+    "failed_at": "2026-11-29T22:13:27.734681+00:00"
+  },
+  {
+    "key": "anthropic claims claude coding development rejects sabotages tied work",
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "source_urls": [
+      "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHsFDcgiLphGqnL2zz'}",
+    "failed_at": "2026-11-29T22:13:27.843969+00:00"
+  },
+  {
+    "key": "application decision don't every llm make need",
+    "title": "You Don't Need an LLM to Make Every Decision in Your Application",
+    "source_urls": [
+      "https://dev.to/angelobelchior/you-dont-need-an-llm-to-make-every-decision-in-your-application-24kl"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHsjivMXLrnfz4Yr13'}",
+    "failed_at": "2026-11-29T22:13:27.963006+00:00"
   }
 ]
