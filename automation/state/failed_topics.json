@@ -650,5 +650,52 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChXzHsjivMXLrnfz4Yr13'}",
     "failed_at": "2026-11-29T22:13:27.963006+00:00"
+  },
+  {
+    "key": "four has independent popular ranked test testing tools yet",
+    "title": "Four popular AI testing tools, and no independent test has ranked them yet.",
+    "source_urls": [
+      "https://dev.to/technaom/four-popular-ai-testing-tools-and-no-independent-test-has-ranked-them-yet-4262"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgDzgFPZZqCyr516pPi'}",
+    "failed_at": "2026-11-30T19:37:43.865300+00:00"
+  },
+  {
+    "key": "agents cli firewall investigate manage vercel",
+    "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+    "source_urls": [
+      "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgE1KgPVWWZUmssGmQD'}",
+    "failed_at": "2026-11-30T19:37:43.981617+00:00"
+  },
+  {
+    "key": "autofa explain fail models nvidia open sources",
+    "title": "NVIDIA open-sources AutoFA to explain why AI models fail",
+    "source_urls": [
+      "https://dev.to/mikefluff/nvidia-open-sources-autofa-to-explain-why-ai-models-fail-31ee"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgE1ohgLza1kunPLnC8'}",
+    "failed_at": "2026-11-30T19:37:44.094394+00:00"
+  },
+  {
+    "key": "amazon challenge docs google launches microsoft native sheets slides",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "source_urls": [
+      "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "https://theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgE2LwxtATrwn1cjFKW'}",
+    "failed_at": "2026-11-30T19:37:44.252444+00:00"
+  },
+  {
+    "key": "apple deals improving licensing news publishers responses several siri through",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "source_urls": [
+      "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgE2ztryE556Jbmx66t'}",
+    "failed_at": "2026-11-30T19:37:44.384211+00:00"
   }
 ]
