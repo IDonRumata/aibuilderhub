@@ -697,5 +697,14 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'You have reached your specified API usage limits. You will regain access on 2026-12-01 at 00:00 UTC.'}, 'request_id': 'req_011ChZgE2ztryE556Jbmx66t'}",
     "failed_at": "2026-11-30T19:37:44.384211+00:00"
+  },
+  {
+    "key": "available gateway step",
+    "title": "Step 5 now available on AI Gateway",
+    "source_urls": [
+      "https://vercel.com/changelog/step-5-now-available-on-ai-gateway"
+    ],
+    "reason": "final dedup check: semantic similarity 0.682 >= 0.62 (vs step-5-preview-vercel-ai-gateway)",
+    "failed_at": "2026-12-01T06:01:01.889996+00:00"
   }
 ]

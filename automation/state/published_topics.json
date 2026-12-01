@@ -398,5 +398,15 @@
     ],
     "content_hash": "cfd4b8ba330581f6f4d31669e39796eb",
     "published_at": "2026-11-26T23:59:15.458284Z"
+  },
+  {
+    "slug": "vquery-ai-built-esxi-security-scanner",
+    "canonical_topic": "build esxi found hosts lab one solo unpatched",
+    "title": "A solo build found 37 unpatched ESXi hosts in one lab",
+    "source_urls": [
+      "https://dev.to/daya_sankar_199320fda6882/building-vquery-how-ai-helped-us-secure-esxi-pck"
+    ],
+    "content_hash": "8f1386d851efadb66bb14428f82e9e3d",
+    "published_at": "2026-12-01T06:03:35.116687Z"
   }
 ]
