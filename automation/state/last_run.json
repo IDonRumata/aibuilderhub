@@ -1,43 +1,7 @@
 {
-  "finished_at": "2026-12-01T06:03:35.125751+00:00",
-  "published": true,
-  "count": 1,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/vquery-ai-built-esxi-security-scanner.md",
-      "slug": "vquery-ai-built-esxi-security-scanner",
-      "title": "A solo build found 37 unpatched ESXi hosts in one lab",
-      "word_count": 758,
-      "source_urls": [
-        "https://dev.to/daya_sankar_199320fda6882/building-vquery-how-ai-helped-us-secure-esxi-pck"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 19
-    }
-  ],
-  "failed_attempts": [
-    {
-      "topic": "Step 5 now available on AI Gateway",
-      "reason": "final dedup check: semantic similarity 0.682 >= 0.62 (vs step-5-preview-vercel-ai-gateway)"
-    }
-  ],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 36,
-    "input_tokens": 133395,
-    "output_tokens": 27020,
-    "cache_read_tokens": 69884,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/vquery-ai-built-esxi-security-scanner.md",
-  "slug": "vquery-ai-built-esxi-security-scanner",
-  "title": "A solo build found 37 unpatched ESXi hosts in one lab",
-  "word_count": 758,
-  "source_urls": [
-    "https://dev.to/daya_sankar_199320fda6882/building-vquery-how-ai-helped-us-secure-esxi-pck"
-  ],
-  "critic_rounds": 3,
-  "llm_calls": 19
+  "finished_at": "2026-12-02T03:18:49.409132+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: last post was 21h ago, below the 36h spacing",
+  "published_last_week": 2
 }
