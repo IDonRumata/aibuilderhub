@@ -408,5 +408,15 @@
     ],
     "content_hash": "8f1386d851efadb66bb14428f82e9e3d",
     "published_at": "2026-12-01T06:03:35.116687Z"
+  },
+  {
+    "slug": "caveman-skill-brief-ai-agents",
+    "canonical_topic": "agents brief chatty fix skill that's trying",
+    "title": "The \"be brief\" skill that's trying to fix chatty AI agents",
+    "source_urls": [
+      "https://dev.to/skillselion/caveman-vs-be-brief-what-the-skill-keeps-exact-and-the-7-cases-where-it-writes-full-sentences-3inc"
+    ],
+    "content_hash": "049c1838e7cabf2965b8ca2a628c2e23",
+    "published_at": "2026-12-03T08:03:40.899512Z"
   }
 ]

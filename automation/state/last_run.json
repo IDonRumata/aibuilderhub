@@ -1,7 +1,38 @@
 {
-  "finished_at": "2026-12-02T13:11:28.807544+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "on schedule: last post was 31h ago, below the 36h spacing",
-  "published_last_week": 2
+  "finished_at": "2026-12-03T08:03:40.909095+00:00",
+  "published": true,
+  "count": 1,
+  "draft": false,
+  "posts": [
+    {
+      "path": "src/content/blog/caveman-skill-brief-ai-agents.md",
+      "slug": "caveman-skill-brief-ai-agents",
+      "title": "The \"be brief\" skill that's trying to fix chatty AI agents",
+      "word_count": 805,
+      "source_urls": [
+        "https://dev.to/skillselion/caveman-vs-be-brief-what-the-skill-keeps-exact-and-the-7-cases-where-it-writes-full-sentences-3inc"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 18
+    }
+  ],
+  "failed_attempts": [],
+  "published_last_week": 3,
+  "weekly_target": 3,
+  "usage": {
+    "calls": 18,
+    "input_tokens": 68241,
+    "output_tokens": 15268,
+    "cache_read_tokens": 31782,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/caveman-skill-brief-ai-agents.md",
+  "slug": "caveman-skill-brief-ai-agents",
+  "title": "The \"be brief\" skill that's trying to fix chatty AI agents",
+  "word_count": 805,
+  "source_urls": [
+    "https://dev.to/skillselion/caveman-vs-be-brief-what-the-skill-keeps-exact-and-the-7-cases-where-it-writes-full-sentences-3inc"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 18
 }
