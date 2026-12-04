@@ -706,5 +706,17 @@
     ],
     "reason": "final dedup check: semantic similarity 0.682 >= 0.62 (vs step-5-preview-vercel-ai-gateway)",
     "failed_at": "2026-12-01T06:01:01.889996+00:00"
+  },
+  {
+    "key": "35b a3b qwen4",
+    "title": "Qwen4-35B-A3B",
+    "source_urls": [
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "https://dev.to/githubopensource/navigating-qwen4-35b-a3b-apple-neural-engine-bypasses-and-new-open-weights-1jhh",
+      "https://marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context",
+      "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway"
+    ],
+    "reason": "banned patterns survived the rewrite: uniform-paragraphs",
+    "failed_at": "2026-12-04T22:43:04.083511+00:00"
   }
 ]

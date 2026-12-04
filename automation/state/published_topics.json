@@ -418,5 +418,15 @@
     ],
     "content_hash": "049c1838e7cabf2965b8ca2a628c2e23",
     "published_at": "2026-12-03T08:03:40.899512Z"
+  },
+  {
+    "slug": "weavon-pandoc-rust-replacement",
+    "canonical_topic": "clone install pandoc skips tex weavon",
+    "title": "Weavon: a 9.3 MB Pandoc clone that skips the TeX install",
+    "source_urls": [
+      "https://github.com/weavon/weavon"
+    ],
+    "content_hash": "2c42aaf80592ee3f4ecc661a21584774",
+    "published_at": "2026-12-04T22:45:33.879662Z"
   }
 ]
