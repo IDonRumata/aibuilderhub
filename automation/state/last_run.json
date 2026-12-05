@@ -1,43 +1,7 @@
 {
-  "finished_at": "2026-12-04T22:45:33.889121+00:00",
-  "published": true,
-  "count": 1,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/weavon-pandoc-rust-replacement.md",
-      "slug": "weavon-pandoc-rust-replacement",
-      "title": "Weavon: a 9.3 MB Pandoc clone that skips the TeX install",
-      "word_count": 837,
-      "source_urls": [
-        "https://github.com/weavon/weavon"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 17
-    }
-  ],
-  "failed_attempts": [
-    {
-      "topic": "Qwen4-35B-A3B",
-      "reason": "banned patterns survived the rewrite: uniform-paragraphs"
-    }
-  ],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 36,
-    "input_tokens": 140752,
-    "output_tokens": 29450,
-    "cache_read_tokens": 69884,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/weavon-pandoc-rust-replacement.md",
-  "slug": "weavon-pandoc-rust-replacement",
-  "title": "Weavon: a 9.3 MB Pandoc clone that skips the TeX install",
-  "word_count": 837,
-  "source_urls": [
-    "https://github.com/weavon/weavon"
-  ],
-  "critic_rounds": 3,
-  "llm_calls": 17
+  "finished_at": "2026-12-05T15:51:06.866652+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
+  "published_last_week": 3
 }
