@@ -428,5 +428,15 @@
     ],
     "content_hash": "2c42aaf80592ee3f4ecc661a21584774",
     "published_at": "2026-12-04T22:45:33.879662Z"
+  },
+  {
+    "slug": "ai-coding-burnout-solo-builders",
+    "canonical_topic": "building burnout real risk solo tools",
+    "title": "The real burnout risk of building solo with AI tools",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=50808749"
+    ],
+    "content_hash": "9888cfaaff0e0f9ed52349b1197165e2",
+    "published_at": "2026-12-08T18:58:29.298399Z"
   }
 ]
