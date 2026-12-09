@@ -1,38 +1,7 @@
 {
-  "finished_at": "2026-12-08T18:58:29.306369+00:00",
-  "published": true,
-  "count": 1,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/ai-coding-burnout-solo-builders.md",
-      "slug": "ai-coding-burnout-solo-builders",
-      "title": "The real burnout risk of building solo with AI tools",
-      "word_count": 809,
-      "source_urls": [
-        "https://news.ycombinator.com/item?id=50808749"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 19
-    }
-  ],
-  "failed_attempts": [],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 19,
-    "input_tokens": 68031,
-    "output_tokens": 14894,
-    "cache_read_tokens": 33846,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/ai-coding-burnout-solo-builders.md",
-  "slug": "ai-coding-burnout-solo-builders",
-  "title": "The real burnout risk of building solo with AI tools",
-  "word_count": 809,
-  "source_urls": [
-    "https://news.ycombinator.com/item?id=50808749"
-  ],
-  "critic_rounds": 3,
-  "llm_calls": 19
+  "finished_at": "2026-12-09T01:24:02.143731+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
+  "published_last_week": 3
 }
