@@ -438,5 +438,17 @@
     ],
     "content_hash": "9888cfaaff0e0f9ed52349b1197165e2",
     "published_at": "2026-12-08T18:58:29.298399Z"
+  },
+  {
+    "slug": "gemini-transcribe-1-price-cut",
+    "canonical_topic": "accurate cheaper get google's models transcription",
+    "title": "Google's transcription models get cheaper, more accurate",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+      "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    ],
+    "content_hash": "30dd99e132c424d99da8cf2bb3d77e8f",
+    "published_at": "2026-12-10T23:20:30.911857Z"
   }
 ]
