@@ -1,42 +1,7 @@
 {
-  "finished_at": "2026-12-10T23:20:30.920120+00:00",
-  "published": true,
-  "count": 1,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/gemini-transcribe-1-price-cut.md",
-      "slug": "gemini-transcribe-1-price-cut",
-      "title": "Google's transcription models get cheaper, more accurate",
-      "word_count": 701,
-      "source_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-        "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-        "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 17
-    }
-  ],
-  "failed_attempts": [],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 17,
-    "input_tokens": 65363,
-    "output_tokens": 11372,
-    "cache_read_tokens": 30011,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/gemini-transcribe-1-price-cut.md",
-  "slug": "gemini-transcribe-1-price-cut",
-  "title": "Google's transcription models get cheaper, more accurate",
-  "word_count": 701,
-  "source_urls": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-    "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-    "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-  ],
-  "critic_rounds": 3,
-  "llm_calls": 17
+  "finished_at": "2026-12-11T07:43:39.557244+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
+  "published_last_week": 3
 }
