@@ -450,5 +450,15 @@
     ],
     "content_hash": "30dd99e132c424d99da8cf2bb3d77e8f",
     "published_at": "2026-12-10T23:20:30.911857Z"
+  },
+  {
+    "slug": "loop-engineering-claude-md-rule",
+    "canonical_topic": "agents claude hours rule stop unsupervised wasting",
+    "title": "A CLAUDE.md rule to stop agents wasting hours unsupervised",
+    "source_urls": [
+      "https://dev.to/tanoura/loop-engineering-a-claudemd-rule-for-ai-agents-that-run-for-hours-without-check-ins-464g"
+    ],
+    "content_hash": "b510e8122cc98ed184c04b1ed45e18cd",
+    "published_at": "2026-12-12T22:37:31.812031Z"
   }
 ]
