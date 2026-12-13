@@ -1,38 +1,7 @@
 {
-  "finished_at": "2026-12-12T22:37:31.823289+00:00",
-  "published": true,
-  "count": 1,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/loop-engineering-claude-md-rule.md",
-      "slug": "loop-engineering-claude-md-rule",
-      "title": "A CLAUDE.md rule to stop agents wasting hours unsupervised",
-      "word_count": 803,
-      "source_urls": [
-        "https://dev.to/tanoura/loop-engineering-a-claudemd-rule-for-ai-agents-that-run-for-hours-without-check-ins-464g"
-      ],
-      "critic_rounds": 2,
-      "llm_calls": 14
-    }
-  ],
-  "failed_attempts": [],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 14,
-    "input_tokens": 49818,
-    "output_tokens": 11835,
-    "cache_read_tokens": 23014,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/loop-engineering-claude-md-rule.md",
-  "slug": "loop-engineering-claude-md-rule",
-  "title": "A CLAUDE.md rule to stop agents wasting hours unsupervised",
-  "word_count": 803,
-  "source_urls": [
-    "https://dev.to/tanoura/loop-engineering-a-claudemd-rule-for-ai-agents-that-run-for-hours-without-check-ins-464g"
-  ],
-  "critic_rounds": 2,
-  "llm_calls": 14
+  "finished_at": "2026-12-13T06:01:43.240478+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
+  "published_last_week": 3
 }
