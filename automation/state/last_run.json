@@ -1,7 +1,51 @@
 {
-  "finished_at": "2026-12-15T12:08:13.799948+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
-  "published_last_week": 3
+  "finished_at": "2026-12-16T02:37:47.059881+00:00",
+  "published": true,
+  "count": 1,
+  "draft": false,
+  "posts": [
+    {
+      "path": "src/content/blog/gemini-computer-use-free-mac.md",
+      "slug": "gemini-computer-use-free-mac",
+      "title": "Gemini's Computer Use is now free on Mac",
+      "word_count": 642,
+      "source_urls": [
+        "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users",
+        "https://zapier.com/blog/gemini-canvas"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 18
+    }
+  ],
+  "failed_attempts": [
+    {
+      "topic": "Gemini Decision 2",
+      "reason": "critics returned REJECT after 3 rounds"
+    },
+    {
+      "topic": "Skydive",
+      "reason": "critics returned REJECT after 3 rounds"
+    }
+  ],
+  "published_last_week": 3,
+  "weekly_target": 3,
+  "usage": {
+    "calls": 49,
+    "input_tokens": 202906,
+    "output_tokens": 37151,
+    "cache_read_tokens": 98838,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/gemini-computer-use-free-mac.md",
+  "slug": "gemini-computer-use-free-mac",
+  "title": "Gemini's Computer Use is now free on Mac",
+  "word_count": 642,
+  "source_urls": [
+    "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users",
+    "https://zapier.com/blog/gemini-canvas"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 18
 }

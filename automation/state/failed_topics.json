@@ -718,5 +718,28 @@
     ],
     "reason": "banned patterns survived the rewrite: uniform-paragraphs",
     "failed_at": "2026-12-04T22:43:04.083511+00:00"
+  },
+  {
+    "key": "decision gemini",
+    "title": "Gemini Decision 2",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "https://dev.to/tin_thnhbnh_6d6c9102d/stop-asking-an-llm-to-classify-gemini-decision-2-returns-probabilities-in-120ms-1o4n",
+      "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway"
+    ],
+    "reason": "critics returned REJECT after 3 rounds",
+    "failed_at": "2026-12-16T02:33:35.844090+00:00"
+  },
+  {
+    "key": "skydive",
+    "title": "Skydive",
+    "source_urls": [
+      "https://openai.com/index/meet-skydive",
+      "https://marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac",
+      "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+    ],
+    "reason": "critics returned REJECT after 3 rounds",
+    "failed_at": "2026-12-16T02:35:20.136317+00:00"
   }
 ]
