@@ -790,5 +790,56 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9FZcCAQW9t9SpzWNNxF'}",
     "failed_at": "2026-12-18T13:14:31.427977+00:00"
+  },
+  {
+    "key": "gemini helium",
+    "title": "Gemini Helium",
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEhj8J18W2x3geCxwj'}",
+    "failed_at": "2026-12-18T19:56:46.494198+00:00"
+  },
+  {
+    "key": "alternative open openai skydive source",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "source_urls": [
+      "https://github.com/web-casa/divemakeup",
+      "https://zapier.com/blog/openai-skydive"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEibTyXM9D8jmrptDn'}",
+    "failed_at": "2026-12-18T19:56:46.661708+00:00"
+  },
+  {
+    "key": "ask have meet own page",
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=50950472"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEjFA61sXBpxKgDdHz'}",
+    "failed_at": "2026-12-18T19:56:46.802416+00:00"
+  },
+  {
+    "key": "adds durable execution harnessagent",
+    "title": "HarnessAgent v2 adds durable execution",
+    "source_urls": [
+      "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEjrN993mVwFrXtxjd'}",
+    "failed_at": "2026-12-18T19:56:46.951992+00:00"
+  },
+  {
+    "key": "2027 automation fit good marketing n8n",
+    "title": "n8n for marketing automation: Is it a good fit? [2027]",
+    "source_urls": [
+      "https://zapier.com/blog/n8n-for-marketing-automation",
+      "https://zapier.com/blog/what-is-n8n"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEkX47V8VA3gKWACVA'}",
+    "failed_at": "2026-12-18T19:56:47.091376+00:00"
   }
 ]
