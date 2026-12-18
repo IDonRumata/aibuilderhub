@@ -741,5 +741,54 @@
     ],
     "reason": "critics returned REJECT after 3 rounds",
     "failed_at": "2026-12-16T02:35:20.136317+00:00"
+  },
+  {
+    "key": "flash mistral nano",
+    "title": "Mistral 5 Nano and Flash",
+    "source_urls": [
+      "https://mistral.ai/news/mistral-5",
+      "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
+      "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe",
+      "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway"
+    ],
+    "reason": "critics returned REJECT after 3 rounds",
+    "failed_at": "2026-12-18T13:12:55.289288+00:00"
+  },
+  {
+    "key": "2026's against agentic benchmarking built different engineering engineers i'm top velocity",
+    "title": "Why I'm Built Different: Benchmarking My Agentic Engineering Velocity Against 2026's Top Engineers",
+    "source_urls": [
+      "https://dev.to/hrlpavan/why-im-built-different-benchmarking-my-agentic-engineering-velocity-against-2026s-top-engineers-24lp"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9FZaKYiuGz9LxuQ5eqZ'}",
+    "failed_at": "2026-12-18T13:14:31.009302+00:00"
+  },
+  {
+    "key": "account claude sign use zapier",
+    "title": "You can now use your Claude account to sign in to Zapier",
+    "source_urls": [
+      "https://zapier.com/blog/sign-in-to-zapier-with-claude",
+      "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9FZazEXpFGGDvxxHXRH'}",
+    "failed_at": "2026-12-18T13:14:31.151531+00:00"
+  },
+  {
+    "key": "arrow available free gateway quiverai telos",
+    "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+    "source_urls": [
+      "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9FZbbSkwgfAX7js75gd'}",
+    "failed_at": "2026-12-18T13:14:31.285435+00:00"
+  },
+  {
+    "key": "agent agents brings hooks plugins portable",
+    "title": "Agent Plugins 1.1 brings portable hooks to agents",
+    "source_urls": [
+      "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9FZcCAQW9t9SpzWNNxF'}",
+    "failed_at": "2026-12-18T13:14:31.427977+00:00"
   }
 ]
