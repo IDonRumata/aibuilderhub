@@ -1,28 +1,28 @@
 {
-  "finished_at": "2026-12-19T12:39:42.563112+00:00",
+  "finished_at": "2026-12-19T19:14:03.617251+00:00",
   "published": false,
   "count": 0,
   "reason": "all 5 topic(s) failed review",
   "failed_attempts": [
     {
-      "topic": "MiniMax M4 Review & API Deployment Guide (2026): 2.74T MoE, 1M Context & Caching Economics",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iW2J1YXj6aAWcTrHv'}"
+      "topic": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnegYujTK4P89Cu2cB'}"
     },
     {
-      "topic": "Token Pass now starts at $5 for up to $100 in tokens",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iWixk3T5EbAX9D6dD'}"
+      "topic": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfUBL5pixLEju1uNy'}"
     },
     {
-      "topic": "Your coding agent's memory goes stale. Here's what six developers tried.",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXKBttwZQ2nqiH8TR'}"
+      "topic": "Zapier MCP Review: 3 Signs a Chat Request Should Become a Zap",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfxCNLUHFjT6SQzxT'}"
     },
     {
-      "topic": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXtuonpn5WoL7BFw4'}"
+      "topic": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngRUQzGFn4FP36VuX'}"
     },
     {
-      "topic": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iYUdfT9gKQv9o2GdS'}"
+      "topic": "OpenAI's GPT-5.6 in Kiro Cuts Token Cost — It Doesn't Cut the Review Work",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngtFg4oMm5dDwMhgu'}"
     }
   ],
   "usage": {

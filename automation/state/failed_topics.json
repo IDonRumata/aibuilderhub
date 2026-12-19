@@ -886,5 +886,51 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iYUdfT9gKQv9o2GdS'}",
     "failed_at": "2026-12-19T12:39:42.554438+00:00"
+  },
+  {
+    "key": "adjacent any biology code opus refuses tell work",
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=50968353"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnegYujTK4P89Cu2cB'}",
+    "failed_at": "2026-12-19T19:14:02.969348+00:00"
+  },
+  {
+    "key": "'discoveries' anthropic biology claude's scientists test thousands wants",
+    "title": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
+    "source_urls": [
+      "https://dev.to/hafidzdev/anthropic-wants-scientists-to-test-claudes-thousands-of-biology-discoveries-25l8",
+      "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfUBL5pixLEju1uNy'}",
+    "failed_at": "2026-12-19T19:14:03.078599+00:00"
+  },
+  {
+    "key": "become chat mcp request review signs zap zapier",
+    "title": "Zapier MCP Review: 3 Signs a Chat Request Should Become a Zap",
+    "source_urls": [
+      "https://dev.to/fun_fun_19313eced54af3c68/zapier-mcp-review-3-signs-a-chat-request-should-become-a-zap-24fi"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfxCNLUHFjT6SQzxT'}",
+    "failed_at": "2026-12-19T19:14:03.195469+00:00"
+  },
+  {
+    "key": "agents decisions humans lost openai's research took track while",
+    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "source_urls": [
+      "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngRUQzGFn4FP36VuX'}",
+    "failed_at": "2026-12-19T19:14:03.303587+00:00"
+  },
+  {
+    "key": "cost cut cuts doesn't gpt kiro openai's review token work",
+    "title": "OpenAI's GPT-5.6 in Kiro Cuts Token Cost — It Doesn't Cut the Review Work",
+    "source_urls": [
+      "https://dev.to/neticslabs/openais-gpt-56-in-kiro-cuts-token-cost-it-doesnt-cut-the-review-work-1lm2"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngtFg4oMm5dDwMhgu'}",
+    "failed_at": "2026-12-19T19:14:03.415128+00:00"
   }
 ]
