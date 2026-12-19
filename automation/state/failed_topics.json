@@ -841,5 +841,50 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEkX47V8VA3gKWACVA'}",
     "failed_at": "2026-12-18T19:56:47.091376+00:00"
+  },
+  {
+    "key": "2026 74t api caching context deployment economics guide minimax moe review",
+    "title": "MiniMax M4 Review & API Deployment Guide (2026): 2.74T MoE, 1M Context & Caching Economics",
+    "source_urls": [
+      "https://dev.to/jackyrwj/minimax-m4-review-api-deployment-guide-2026-274t-moe-1m-context-caching-economics-147k"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iW2J1YXj6aAWcTrHv'}",
+    "failed_at": "2026-12-19T12:39:42.008622+00:00"
+  },
+  {
+    "key": "100 pass starts token tokens",
+    "title": "Token Pass now starts at $5 for up to $100 in tokens",
+    "source_urls": [
+      "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iWixk3T5EbAX9D6dD'}",
+    "failed_at": "2026-12-19T12:39:42.146635+00:00"
+  },
+  {
+    "key": "agent's coding developers goes here's memory six stale tried",
+    "title": "Your coding agent's memory goes stale. Here's what six developers tried.",
+    "source_urls": [
+      "https://dev.to/zlareb1/your-coding-agents-memory-goes-stale-heres-what-six-developers-tried-n9b"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXKBttwZQ2nqiH8TR'}",
+    "failed_at": "2026-12-19T12:39:42.282875+00:00"
+  },
+  {
+    "key": "amazon bedrock glm image input loop math token transformer video",
+    "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+    "source_urls": [
+      "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXtuonpn5WoL7BFw4'}",
+    "failed_at": "2026-12-19T12:39:42.418446+00:00"
+  },
+  {
+    "key": "10k code line review show w26 whiteboard",
+    "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "source_urls": [
+      "https://whiteboard.build/"
+    ],
+    "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iYUdfT9gKQv9o2GdS'}",
+    "failed_at": "2026-12-19T12:39:42.554438+00:00"
   }
 ]

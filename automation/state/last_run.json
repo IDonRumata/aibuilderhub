@@ -1,28 +1,28 @@
 {
-  "finished_at": "2026-12-18T19:56:47.104323+00:00",
+  "finished_at": "2026-12-19T12:39:42.563112+00:00",
   "published": false,
   "count": 0,
   "reason": "all 5 topic(s) failed review",
   "failed_attempts": [
     {
-      "topic": "Gemini Helium",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEhj8J18W2x3geCxwj'}"
+      "topic": "MiniMax M4 Review & API Deployment Guide (2026): 2.74T MoE, 1M Context & Caching Economics",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iW2J1YXj6aAWcTrHv'}"
     },
     {
-      "topic": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEibTyXM9D8jmrptDn'}"
+      "topic": "Token Pass now starts at $5 for up to $100 in tokens",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iWixk3T5EbAX9D6dD'}"
     },
     {
-      "topic": "Ask HN: Should HN have its own /meet page?",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEjFA61sXBpxKgDdHz'}"
+      "topic": "Your coding agent's memory goes stale. Here's what six developers tried.",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXKBttwZQ2nqiH8TR'}"
     },
     {
-      "topic": "HarnessAgent v2 adds durable execution",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEjrN993mVwFrXtxjd'}"
+      "topic": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iXtuonpn5WoL7BFw4'}"
     },
     {
-      "topic": "n8n for marketing automation: Is it a good fit? [2027]",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9nEkX47V8VA3gKWACVA'}"
+      "topic": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiB6iYUdfT9gKQv9o2GdS'}"
     }
   ],
   "usage": {
