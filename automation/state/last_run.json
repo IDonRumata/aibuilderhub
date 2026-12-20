@@ -1,49 +1,7 @@
 {
-  "finished_at": "2026-12-20T12:49:12.543110+00:00",
-  "published": true,
-  "count": 2,
-  "draft": false,
-  "posts": [
-    {
-      "path": "src/content/blog/canvas-browser-infinite-canvas-tabs.md",
-      "slug": "canvas-browser-infinite-canvas-tabs",
-      "title": "Canvas Browser: tabs rebuilt as an infinite board",
-      "word_count": 830,
-      "source_urls": [
-        "https://news.ycombinator.com/item?id=50975131"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 18
-    },
-    {
-      "path": "src/content/blog/basou-1-0-semver-no-features.md",
-      "slug": "basou-1-0-semver-no-features",
-      "title": "A CLI's 1.0 release added zero features. That's the point",
-      "word_count": 837,
-      "source_urls": [
-        "https://dev.to/takashimatsuyama/basou-10-added-no-features-what-semver-promises-for-a-cli-that-ai-agents-call-15nl"
-      ],
-      "critic_rounds": 3,
-      "llm_calls": 16
-    }
-  ],
-  "failed_attempts": [],
-  "published_last_week": 3,
-  "weekly_target": 3,
-  "usage": {
-    "calls": 34,
-    "input_tokens": 130763,
-    "output_tokens": 26097,
-    "cache_read_tokens": 66049,
-    "cache_write_tokens": 6027
-  },
-  "path": "src/content/blog/canvas-browser-infinite-canvas-tabs.md",
-  "slug": "canvas-browser-infinite-canvas-tabs",
-  "title": "Canvas Browser: tabs rebuilt as an infinite board",
-  "word_count": 830,
-  "source_urls": [
-    "https://news.ycombinator.com/item?id=50975131"
-  ],
-  "critic_rounds": 3,
-  "llm_calls": 18
+  "finished_at": "2026-12-20T19:27:06.547107+00:00",
+  "published": false,
+  "count": 0,
+  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
+  "published_last_week": 3
 }
