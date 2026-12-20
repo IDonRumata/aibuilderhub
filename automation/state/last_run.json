@@ -1,35 +1,49 @@
 {
-  "finished_at": "2026-12-19T19:14:03.617251+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "all 5 topic(s) failed review",
-  "failed_attempts": [
+  "finished_at": "2026-12-20T12:49:12.543110+00:00",
+  "published": true,
+  "count": 2,
+  "draft": false,
+  "posts": [
     {
-      "topic": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnegYujTK4P89Cu2cB'}"
+      "path": "src/content/blog/canvas-browser-infinite-canvas-tabs.md",
+      "slug": "canvas-browser-infinite-canvas-tabs",
+      "title": "Canvas Browser: tabs rebuilt as an infinite board",
+      "word_count": 830,
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=50975131"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 18
     },
     {
-      "topic": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfUBL5pixLEju1uNy'}"
-    },
-    {
-      "topic": "Zapier MCP Review: 3 Signs a Chat Request Should Become a Zap",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcnfxCNLUHFjT6SQzxT'}"
-    },
-    {
-      "topic": "OpenAI's AI agents took on more research decisions while humans lost track",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngRUQzGFn4FP36VuX'}"
-    },
-    {
-      "topic": "OpenAI's GPT-5.6 in Kiro Cuts Token Cost — It Doesn't Cut the Review Work",
-      "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngtFg4oMm5dDwMhgu'}"
+      "path": "src/content/blog/basou-1-0-semver-no-features.md",
+      "slug": "basou-1-0-semver-no-features",
+      "title": "A CLI's 1.0 release added zero features. That's the point",
+      "word_count": 837,
+      "source_urls": [
+        "https://dev.to/takashimatsuyama/basou-10-added-no-features-what-semver-promises-for-a-cli-that-ai-agents-call-15nl"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 16
     }
   ],
+  "failed_attempts": [],
+  "published_last_week": 3,
+  "weekly_target": 3,
   "usage": {
-    "calls": 5,
-    "input_tokens": 0,
-    "output_tokens": 0,
-    "cache_read_tokens": 0,
-    "cache_write_tokens": 0
-  }
+    "calls": 34,
+    "input_tokens": 130763,
+    "output_tokens": 26097,
+    "cache_read_tokens": 66049,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/canvas-browser-infinite-canvas-tabs.md",
+  "slug": "canvas-browser-infinite-canvas-tabs",
+  "title": "Canvas Browser: tabs rebuilt as an infinite board",
+  "word_count": 830,
+  "source_urls": [
+    "https://news.ycombinator.com/item?id=50975131"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 18
 }

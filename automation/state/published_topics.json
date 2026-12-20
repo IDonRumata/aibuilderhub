@@ -472,5 +472,25 @@
     ],
     "content_hash": "1bba264dea0e0557c9c78e45865b9e95",
     "published_at": "2026-12-16T02:37:47.052409Z"
+  },
+  {
+    "slug": "canvas-browser-infinite-canvas-tabs",
+    "canonical_topic": "board browser canvas infinite rebuilt tabs",
+    "title": "Canvas Browser: tabs rebuilt as an infinite board",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=50975131"
+    ],
+    "content_hash": "77dcd043e9f70dd8bbccb4c87fc55123",
+    "published_at": "2026-12-20T12:47:06.021842Z"
+  },
+  {
+    "slug": "basou-1-0-semver-no-features",
+    "canonical_topic": "added cli's features point release that's zero",
+    "title": "A CLI's 1.0 release added zero features. That's the point",
+    "source_urls": [
+      "https://dev.to/takashimatsuyama/basou-10-added-no-features-what-semver-promises-for-a-cli-that-ai-agents-call-15nl"
+    ],
+    "content_hash": "53ea8e003e3ea4a0a8999b8c78057882",
+    "published_at": "2026-12-20T12:49:12.536299Z"
   }
 ]
