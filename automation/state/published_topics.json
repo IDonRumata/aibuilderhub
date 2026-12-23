@@ -492,5 +492,15 @@
     ],
     "content_hash": "53ea8e003e3ea4a0a8999b8c78057882",
     "published_at": "2026-12-20T12:49:12.536299Z"
+  },
+  {
+    "slug": "anthropic-trust-problem-claude-builders",
+    "canonical_topic": "anthropic's builders matters problem trust",
+    "title": "Anthropic's trust problem, and why it matters for builders",
+    "source_urls": [
+      "https://news.ycombinator.com/item?id=51010557"
+    ],
+    "content_hash": "3d268c6281a8ef469b055689d43029df",
+    "published_at": "2026-12-23T14:14:32.043019Z"
   }
 ]

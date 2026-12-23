@@ -1,7 +1,38 @@
 {
-  "finished_at": "2026-12-22T20:57:08.558042+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
-  "published_last_week": 3
+  "finished_at": "2026-12-23T14:14:32.053017+00:00",
+  "published": true,
+  "count": 1,
+  "draft": false,
+  "posts": [
+    {
+      "path": "src/content/blog/anthropic-trust-problem-claude-builders.md",
+      "slug": "anthropic-trust-problem-claude-builders",
+      "title": "Anthropic's trust problem, and why it matters for builders",
+      "word_count": 745,
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=51010557"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 18
+    }
+  ],
+  "failed_attempts": [],
+  "published_last_week": 3,
+  "weekly_target": 3,
+  "usage": {
+    "calls": 18,
+    "input_tokens": 67481,
+    "output_tokens": 15782,
+    "cache_read_tokens": 31782,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/anthropic-trust-problem-claude-builders.md",
+  "slug": "anthropic-trust-problem-claude-builders",
+  "title": "Anthropic's trust problem, and why it matters for builders",
+  "word_count": 745,
+  "source_urls": [
+    "https://news.ycombinator.com/item?id=51010557"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 18
 }
