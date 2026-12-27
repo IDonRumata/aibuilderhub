@@ -932,5 +932,24 @@
     ],
     "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiBcngtFg4oMm5dDwMhgu'}",
     "failed_at": "2026-12-19T19:14:03.415128+00:00"
+  },
+  {
+    "key": "can't colin fix force interview people percival things",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "source_urls": [
+      "https://saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap",
+      "https://simonwillison.net/2026/Dec/27/hn-51072289"
+    ],
+    "reason": "critics returned REJECT after 3 rounds",
+    "failed_at": "2026-12-27T13:51:12.691299+00:00"
+  },
+  {
+    "key": "available flash gateway kimi",
+    "title": "Kimi K3.2 Flash now available on AI Gateway",
+    "source_urls": [
+      "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway"
+    ],
+    "reason": "critics returned REJECT after 3 rounds",
+    "failed_at": "2026-12-27T13:53:03.623958+00:00"
   }
 ]

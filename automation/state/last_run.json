@@ -1,7 +1,58 @@
 {
-  "finished_at": "2026-12-26T19:32:38.362488+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
-  "published_last_week": 3
+  "finished_at": "2026-12-27T13:57:13.369743+00:00",
+  "published": true,
+  "count": 2,
+  "draft": false,
+  "posts": [
+    {
+      "path": "src/content/blog/glm-5-4-vercel-token-pass.md",
+      "slug": "glm-5-4-vercel-token-pass",
+      "title": "GLM 5.4 lands on Vercel's Token Pass. Should you care?",
+      "word_count": 698,
+      "source_urls": [
+        "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 17
+    },
+    {
+      "path": "src/content/blog/japan-government-data-ai-agents-mcp.md",
+      "slug": "japan-government-data-ai-agents-mcp",
+      "title": "Five Japanese government datasets your agent can query",
+      "word_count": 786,
+      "source_urls": [
+        "https://dev.to/japandataforai/5-japanese-government-datasets-your-ai-agent-can-call-no-api-key-3op3"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 19
+    }
+  ],
+  "failed_attempts": [
+    {
+      "topic": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "reason": "critics returned REJECT after 3 rounds"
+    },
+    {
+      "topic": "Kimi K3.2 Flash now available on AI Gateway",
+      "reason": "critics returned REJECT after 3 rounds"
+    }
+  ],
+  "published_last_week": 3,
+  "weekly_target": 3,
+  "usage": {
+    "calls": 68,
+    "input_tokens": 257130,
+    "output_tokens": 46094,
+    "cache_read_tokens": 139297,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/glm-5-4-vercel-token-pass.md",
+  "slug": "glm-5-4-vercel-token-pass",
+  "title": "GLM 5.4 lands on Vercel's Token Pass. Should you care?",
+  "word_count": 698,
+  "source_urls": [
+    "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 17
 }
