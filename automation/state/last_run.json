@@ -1,7 +1,38 @@
 {
-  "finished_at": "2026-12-29T21:53:18.900204+00:00",
-  "published": false,
-  "count": 0,
-  "reason": "on schedule: 3 posts in the last 7 days meets the target of 3",
-  "published_last_week": 3
+  "finished_at": "2026-12-30T14:40:00.076140+00:00",
+  "published": true,
+  "count": 1,
+  "draft": false,
+  "posts": [
+    {
+      "path": "src/content/blog/software-factory-ai-coding-debate.md",
+      "slug": "software-factory-ai-coding-debate",
+      "title": "The \"software factory\" pitch: nobody can say what it adds",
+      "word_count": 811,
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=51103021"
+      ],
+      "critic_rounds": 3,
+      "llm_calls": 16
+    }
+  ],
+  "failed_attempts": [],
+  "published_last_week": 3,
+  "weekly_target": 3,
+  "usage": {
+    "calls": 16,
+    "input_tokens": 62339,
+    "output_tokens": 11034,
+    "cache_read_tokens": 28240,
+    "cache_write_tokens": 6027
+  },
+  "path": "src/content/blog/software-factory-ai-coding-debate.md",
+  "slug": "software-factory-ai-coding-debate",
+  "title": "The \"software factory\" pitch: nobody can say what it adds",
+  "word_count": 811,
+  "source_urls": [
+    "https://news.ycombinator.com/item?id=51103021"
+  ],
+  "critic_rounds": 3,
+  "llm_calls": 16
 }
